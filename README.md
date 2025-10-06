@@ -46,7 +46,7 @@ Because this is a self-contained frontend project, there's no complex setup requ
 **To run locally:**
 1.  Clone the repository:
     ```sh
-    git clone [https://github.com/](https://github.com/)[your-github-username]/[your-repo-name].git
+    git clone https://github.com/anusree-a/AstraLens-Nasa-space-apps-challenge-2025.git
     ```
 2.  Open the `index.html` file in your web browser.
 
